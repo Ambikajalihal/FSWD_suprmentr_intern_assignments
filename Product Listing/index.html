@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Product Listing</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<h1>🛒 Product Store</h1>
+
+<!-- FILTER -->
+<select id="filter" onchange="filterProducts()">
+  <option value="all">All</option>
+  <option value="electronics">Electronics</option>
+  <option value="clothing">Clothing</option>
+</select>
+
+<!-- PRODUCTS -->
+<div id="products" class="grid"></div>
+<div id="modal" class="modal">
+  <div class="modal-content" id="modalContent"></div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

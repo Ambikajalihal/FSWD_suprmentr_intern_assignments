@@ -1,0 +1,109 @@
+body{
+margin:0;
+font-family:'Segoe UI',sans-serif;
+}
+
+/* BACKGROUND */
+.light{
+background: linear-gradient(135deg, #667eea, #764ba2);
+min-block-size:100vh;
+}
+
+.dark{
+background:#0f172a;
+min-block-size:100vh;
+}
+
+/* LAYOUT */
+.app{
+display:flex;
+}
+
+/* SIDEBAR */
+.sidebar{
+inline-size:220px;
+block-size:100vh;
+background:rgba(0,0,0,0.5);
+padding:20px;
+display:flex;
+flex-direction:column;
+gap:15px;
+color:white;
+backdrop-filter: blur(10px);
+}
+
+/* LINKS */
+.sidebar a{
+color:white;
+text-decoration:none;
+padding:10px;
+border-radius:8px;
+display:flex;
+align-items:center;
+gap:10px;
+transition:0.3s;
+}
+
+.sidebar a.active,
+.sidebar a:hover{
+background:white;
+color:black;
+}
+
+/* MAIN */
+.main{
+flex:1;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+/* CARD (GLASS) */
+.card{
+background: rgba(255,255,255,0.15);
+backdrop-filter: blur(15px);
+border-radius:15px;
+padding:25px;
+inline-size:320px;
+color:white;
+box-shadow:0 8px 32px rgba(0,0,0,0.3);
+border:1px solid rgba(255,255,255,0.2);
+text-align:center;
+}
+
+/* INPUT */
+input{
+background:rgba(255,255,255,0.2);
+border:none;
+padding:10px;
+border-radius:6px;
+color:white;
+inline-size:80%;
+margin-block-end:10px;
+}
+
+/* BUTTON */
+button{
+background:rgba(255,255,255,0.2);
+border:none;
+padding:10px;
+border-radius:6px;
+color:white;
+cursor:pointer;
+margin:5px;
+}
+
+/* LIST */
+ul{
+list-style:none;
+padding:0;
+}
+
+li{
+display:flex;
+justify-content:space-between;
+background:rgba(255,255,255,0.2);
+margin:5px 0;
+padding:8px;
+border-radius:5px;
+}
